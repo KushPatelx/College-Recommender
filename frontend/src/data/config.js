@@ -1,4 +1,4 @@
-export const API_BASE_URL = "https://depend-both-mapping-hands.trycloudflare.com";
+export const API_BASE_URL = "https://thy-together-anymore-cat.trycloudflare.com";
 
 export const INITIAL_FORM_DATA = {
   ssc_marks: 88.5,
