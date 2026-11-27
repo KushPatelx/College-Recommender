@@ -1,5 +1,4 @@
-export const API_BASE_URL =
-  "https://sellers-mil-treated-expert.trycloudflare.com";
+export const API_BASE_URL = "https://administered-productive-folding-ran.trycloudflare.com";
 
 export const INITIAL_FORM_DATA = {
   ssc_marks: 88.5,
